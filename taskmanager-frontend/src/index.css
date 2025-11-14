@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  @apply bg-gray-100 text-gray-900 font-sans m-0;
+  min-height: 100vh;
+}
+
+a {
+  @apply font-medium no-underline text-indigo-600;
+}
+a:hover {
+  @apply text-indigo-500;
+}
+
+input {
+  @apply border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500;
+}
+
+button {
+  @apply rounded-lg border border-transparent px-4 py-2 font-medium transition;
+  cursor: pointer;
+}
+
+h1 {
+  @apply text-3xl font-bold;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    @apply bg-gray-900 text-gray-100;
+  }
+  a {
+    @apply text-indigo-400;
+  }
+}

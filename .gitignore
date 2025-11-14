@@ -1,0 +1,15 @@
+# Node / Frontend
+node_modules/
+dist/
+.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# .NET / Backend
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
